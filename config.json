@@ -32,5 +32,6 @@
     "whatsapp": "00972592462268",
     "address": "",
     "onlineStore": ""
-  }
+  },
+  "theme": {"primary": "#d4af37", "primaryDark": "#b8912a", "accent": "#f0d47a", "bg": "#0b1230", "surface": "#141f4d", "surface2": "#101a42", "text": "#f5f1e0", "textSoft": "#c9cdea"}
 }
