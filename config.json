@@ -33,15 +33,91 @@
     "address": "",
     "onlineStore": ""
   },
-  "theme": {"primary": "#d4af37", "primaryDark": "#b8912a", "accent": "#f0d47a", "bg": "#0b1230", "surface": "#141f4d", "surface2": "#101a42", "text": "#f5f1e0", "textSoft": "#c9cdea"},
-    "activeTheme": "ليلي ذهبي",
+  "theme": {
+    "primary": "#d4af37",
+    "primaryDark": "#b8912a",
+    "accent": "#f0d47a",
+    "bg": "#0b1230",
+    "surface": "#141f4d",
+    "surface2": "#101a42",
+    "text": "#f5f1e0",
+    "textSoft": "#c9cdea"
+  },
+  "activeTheme": "ليلي ذهبي",
   "themes": {
-    "ليلي ذهبي": {"primary":"#d4af37","primaryDark":"#b8912a","accent":"#f0d47a","bg":"#0b1230","surface":"#141f4d","surface2":"#101a42","text":"#f5f1e0","textSoft":"#c9cdea"},
-    "زمردي": {"primary":"#10b981","primaryDark":"#059669","accent":"#6ee7b7","bg":"#06231c","surface":"#0b3529","surface2":"#082a21","text":"#ecfdf5","textSoft":"#a7f3d0"},
-    "بنفسجي ملكي": {"primary":"#a78bfa","primaryDark":"#8b5cf6","accent":"#ddd6fe","bg":"#1a1033","surface":"#271a4d","surface2":"#201542","text":"#f5f3ff","textSoft":"#c4b5fd"},
-    "أزرق محيطي": {"primary":"#38bdf8","primaryDark":"#0284c7","accent":"#bae6fd","bg":"#041e33","surface":"#0a2f4d","surface2":"#07263f","text":"#f0f9ff","textSoft":"#a5d8ff"},
-    "غروب برتقالي": {"primary":"#fb923c","primaryDark":"#ea580c","accent":"#fed7aa","bg":"#2a1408","surface":"#3d1e0e","surface2":"#331809","text":"#fff7ed","textSoft":"#fdba74"},
-    "عنابي": {"primary":"#fb7185","primaryDark":"#e11d48","accent":"#fecdd3","bg":"#2a0a12","surface":"#3d1220","surface2":"#330e1a","text":"#fff1f2","textSoft":"#fda4af"},
-    "رمضاني": {"primary":"#e8c15a","primaryDark":"#c49a2e","accent":"#f7e3a1","bg":"#071f1a","surface":"#0d332a","surface2":"#0a2a22","text":"#fdf6e0","textSoft":"#cfe8d8"}
+    "ليلي ذهبي": {
+      "primary": "#d4af37",
+      "primaryDark": "#b8912a",
+      "accent": "#f0d47a",
+      "bg": "#0b1230",
+      "surface": "#141f4d",
+      "surface2": "#101a42",
+      "text": "#f5f1e0",
+      "textSoft": "#c9cdea"
+    },
+    "زمردي": {
+      "primary": "#10b981",
+      "primaryDark": "#059669",
+      "accent": "#6ee7b7",
+      "bg": "#06231c",
+      "surface": "#0b3529",
+      "surface2": "#082a21",
+      "text": "#ecfdf5",
+      "textSoft": "#a7f3d0"
+    },
+    "بنفسجي ملكي": {
+      "primary": "#a78bfa",
+      "primaryDark": "#8b5cf6",
+      "accent": "#ddd6fe",
+      "bg": "#1a1033",
+      "surface": "#271a4d",
+      "surface2": "#201542",
+      "text": "#f5f3ff",
+      "textSoft": "#c4b5fd"
+    },
+    "أزرق محيطي": {
+      "primary": "#38bdf8",
+      "primaryDark": "#0284c7",
+      "accent": "#bae6fd",
+      "bg": "#041e33",
+      "surface": "#0a2f4d",
+      "surface2": "#07263f",
+      "text": "#f0f9ff",
+      "textSoft": "#a5d8ff"
+    },
+    "غروب برتقالي": {
+      "primary": "#fb923c",
+      "primaryDark": "#ea580c",
+      "accent": "#fed7aa",
+      "bg": "#2a1408",
+      "surface": "#3d1e0e",
+      "surface2": "#331809",
+      "text": "#fff7ed",
+      "textSoft": "#fdba74"
+    },
+    "عنابي": {
+      "primary": "#fb7185",
+      "primaryDark": "#e11d48",
+      "accent": "#fecdd3",
+      "bg": "#2a0a12",
+      "surface": "#3d1220",
+      "surface2": "#330e1a",
+      "text": "#fff1f2",
+      "textSoft": "#fda4af"
+    },
+    "رمضاني": {
+      "primary": "#e8c15a",
+      "primaryDark": "#c49a2e",
+      "accent": "#f7e3a1",
+      "bg": "#071f1a",
+      "surface": "#0d332a",
+      "surface2": "#0a2a22",
+      "text": "#fdf6e0",
+      "textSoft": "#cfe8d8"
+    }
+  },
+  "sports": {
+    "enabled": true,
+    "matches": []
   }
 }
